@@ -19,10 +19,19 @@ a { color: inherit; }
 
 /* Cielo con estrellas */
 .cielo {
-  position: fixed; inset: 0; z-index: -2; pointer-events: none;
-  background: radial-gradient(80% 50% at 50% 0%, #22366a 0%, transparent 70%), linear-gradient(var(--noche), #0b1328);
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(1.2px 1.2px at 12% 18%, #fff8 50%, transparent 51%),
+    radial-gradient(1px 1px at 78% 9%, #fff9 50%, transparent 51%),
+    radial-gradient(1.4px 1.4px at 64% 32%, #fff6 50%, transparent 51%),
+    radial-gradient(1px 1px at 30% 58%, #fff7 50%, transparent 51%),
+    radial-gradient(1.3px 1.3px at 88% 66%, #fff6 50%, transparent 51%),
+    radial-gradient(1px 1px at 8% 84%, #fff8 50%, transparent 51%),
+    radial-gradient(1px 1px at 46% 90%, #fff5 50%, transparent 51%),
+    radial-gradient(1.2px 1.2px at 52% 12%, #fff5 50%, transparent 51%),
+    radial-gradient(80% 50% at 50% 0%, #22366a 0%, transparent 70%),
+    linear-gradient(var(--noche), #0b1328);
 }
-.lluvia { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 
 /* Portada */
 .portada {
