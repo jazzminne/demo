@@ -82,6 +82,21 @@ h1 { margin: 0; font-weight: 400; }
 h2 { margin: 0 0 2.6rem; font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: clamp(2.1rem, 8vw, 3rem); line-height: 1.15; }
 h3 { margin: 0; font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 1.55rem; line-height: 1.2; }
 
+.intro-disenos { max-width: 36rem; margin: -1.6rem auto 2.4rem; color: #dfe3ee; font-family: "Cormorant Garamond", serif; font-size: 1.22rem; line-height: 1.5; }
+.intro-disenos strong { color: var(--oro-claro); font-weight: 600; }
+
+/* Tarjeta «Tu idea» */
+.idea .telefono { background: transparent; border: 1.5px dashed rgba(217, 184, 120, .55); box-shadow: none; }
+.idea .pantalla {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2rem; padding: 1.6rem;
+  background: radial-gradient(70% 45% at 50% 38%, rgba(217, 184, 120, .16), transparent 70%), linear-gradient(170deg, #1b2c57, #0d1630);
+}
+.idea .luna { width: 58px; height: 58px; filter: drop-shadow(0 0 18px rgba(244, 223, 168, .4)); }
+.idea-titulo { font-family: "Great Vibes", cursive; font-size: 3.1rem; line-height: 1.05; color: var(--oro-claro); }
+.idea-temas { font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.05rem; line-height: 1.55; color: var(--suave); }
+.anim .idea .luna { animation: flota 5s ease-in-out infinite; }
+@keyframes flota { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+
 /* Filtros */
 .filtros { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: -1rem 0 2.8rem; }
 .filtro {
@@ -96,7 +111,7 @@ h3 { margin: 0; font-family: "Cormorant Garamond", serif; font-weight: 600; font
 .galeria { display: grid; gap: 3.6rem 2rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 .demo[hidden] { display: none; }
 .telefono {
-  display: block; width: min(250px, 70vw); margin: 0 auto 1.5rem; padding: 9px; border-radius: 38px;
+  display: block; width: min(250px, 70vw); margin: 0 auto 1.5rem; padding: 9px; border-radius: 38px; text-decoration: none;
   background: linear-gradient(160deg, #2a3a63, #121c38); border: 1px solid var(--borde);
   box-shadow: 0 30px 60px -28px #000c, 0 0 0 1px #0006 inset;
   transition: transform .4s cubic-bezier(.2, .8, .2, 1), box-shadow .4s;

@@ -41,12 +41,32 @@
     gal.append(art);
   });
 
+  // Tarjeta final: tu idea (siempre visible)
+  const idea = document.createElement("article");
+  idea.className = "demo idea aparece";
+  idea.dataset.tipo = "todos";
+  idea.innerHTML = `
+    <a class="telefono" href="https://wa.me/${num}?text=${encodeURIComponent(L.mensajeIdea || L.mensaje)}" target="_blank" rel="noopener" aria-label="Contar mi idea por WhatsApp">
+      <span class="pantalla">
+        <svg class="luna"><use href="#luna"/></svg>
+        <span class="idea-titulo">Tu idea<br>aquí</span>
+        <span class="idea-temas">Vintage · Playa · Infantil · Rústico · Minimalista · Fiesta mexicana · Lo que imagines</span>
+      </span>
+    </a>
+    <div class="info">
+      <span class="etiqueta">Diseño a la medida</span>
+      <h3>Tu concepto, desde cero</h3>
+      <p>¿No ves tu estilo aquí? Lo diseñamos para ti: cualquier tema, colores y animación de apertura.</p>
+      <a class="ver js-whats-idea" href="https://wa.me/${num}?text=${encodeURIComponent(L.mensajeIdea || L.mensaje)}" target="_blank" rel="noopener">Cuéntame tu idea <span aria-hidden="true">→</span></a>
+    </div>`;
+  gal.append(idea);
+
   // Filtros
   $$(".filtro").forEach((b) =>
     b.addEventListener("click", () => {
       $$(".filtro").forEach((x) => { x.classList.toggle("activo", x === b); x.setAttribute("aria-selected", x === b); });
       const t = b.dataset.tipo;
-      $$(".demo").forEach((d) => (d.hidden = t !== "todos" && d.dataset.tipo !== t));
+      $$(".demo").forEach((d) => (d.hidden = t !== "todos" && d.dataset.tipo !== t && !d.classList.contains("idea")));
     })
   );
 

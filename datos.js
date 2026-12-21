@@ -6,6 +6,7 @@ window.LUNARIA = {
   // Vacío = el botón abre WhatsApp y la persona elige el contacto.
   whatsapp: "523347814748",
   mensaje: "¡Hola! Vi tus diseños de Lunaria y me gustaría cotizar una invitación digital.",
+  mensajeIdea: "¡Hola! Tengo una idea para mi invitación digital y me gustaría cotizarla con Lunaria.",
 
   // Redes (vacío = no se muestra)
   instagram: "",   // ej. "https://instagram.com/lunaria.invitaciones"
