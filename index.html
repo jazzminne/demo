@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lunaria · Invitaciones digitales</title>
+  <meta name="description" content="Invitaciones digitales para bodas, XV años y baby showers, con un link personalizado para cada invitado.">
+  <meta name="theme-color" content="#0f1a33">
+  <meta property="og:title" content="Lunaria · Invitaciones digitales">
+  <meta property="og:description" content="Una invitación única para cada invitado. Mira los diseños.">
+  <meta property="og:image" content="muestras/renata-apertura.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1a33'/%3E%3Cpath d='M40 12a22 22 0 1 0 12 38A18 18 0 0 1 40 12z' fill='%23d9b878'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim");</script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="oro" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#f4dfa8"/><stop offset=".45" stop-color="#d4ae67"/><stop offset="1" stop-color="#a87d3c"/>
+      </linearGradient>
+      <symbol id="luna" viewBox="0 0 64 64"><path d="M40 6a26 26 0 1 0 16 44A21 21 0 0 1 40 6z" fill="url(#oro)"/></symbol>
+      <symbol id="estrella" viewBox="0 0 20 20"><path d="M10 0l1.6 8.4L20 10l-8.4 1.6L10 20l-1.6-8.4L0 10l8.4-1.6z" fill="url(#oro)"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="cielo" aria-hidden="true"></div>
+
+  <header class="portada">
+    <div class="marca aparece">
+      <svg class="luna"><use href="#luna"/></svg>
+      <svg class="chispa c1"><use href="#estrella"/></svg>
+      <svg class="chispa c2"><use href="#estrella"/></svg>
+      <svg class="chispa c3"><use href="#estrella"/></svg>
+    </div>
+    <h1 class="aparece"><span class="nombre">Lunaria</span><span class="sub">Invitaciones digitales</span></h1>
+    <p class="lema aparece">Una invitación única para cada invitado: con su nombre, sus lugares y su confirmación, en un solo link.</p>
+    <div class="acciones aparece">
+      <a class="btn oro" href="#disenos">Ver diseños</a>
+      <a class="btn linea js-whats" href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+    </div>
+    <a class="bajar" href="#disenos" aria-label="Ver diseños"><span></span></a>
+  </header>
+
+  <main>
+    <section id="disenos" class="seccion">
+      <p class="antetitulo aparece">Abre una y pruébala</p>
+      <h2 class="aparece">Nuestros diseños</h2>
+      <div class="filtros aparece" role="tablist" aria-label="Filtrar diseños">
+        <button class="filtro activo" data-tipo="todos" role="tab" aria-selected="true">Todos</button>
+        <button class="filtro" data-tipo="boda" role="tab" aria-selected="false">Bodas</button>
+        <button class="filtro" data-tipo="xv" role="tab" aria-selected="false">XV años</button>
+        <button class="filtro" data-tipo="baby" role="tab" aria-selected="false">Baby shower</button>
+      </div>
+      <div class="galeria" id="galeria"></div>
+    </section>
+
+    <section class="seccion como">
+      <p class="antetitulo aparece">Así funciona</p>
+      <h2 class="aparece">Fácil para ti, especial para ellos</h2>
+      <ol class="pasos">
+        <li class="aparece"><span class="num">1</span><h3>Elige tu diseño</h3><p>Escoge el estilo que más te guste y lo adaptamos con tus nombres, fechas, colores y fotos.</p></li>
+        <li class="aparece"><span class="num">2</span><h3>Un link para cada invitado</h3><p>Cada familia recibe su propio link por WhatsApp: la invitación la saluda por su nombre y le dice cuántos lugares tiene.</p></li>
+        <li class="aparece"><span class="num">3</span><h3>Ve quién confirmó</h3><p>Tienes tu lista de confirmaciones al día: quién viene, quién no y cuántas personas, sin perseguir a nadie.</p></li>
+      </ol>
+    </section>
+
+    <section class="seccion incluye">
+      <p class="antetitulo aparece">Cada invitación incluye</p>
+      <h2 class="aparece">Todo en un solo lugar</h2>
+      <ul class="lista aparece">
+        <li><svg><use href="#estrella"/></svg>Animación de apertura</li>
+        <li><svg><use href="#estrella"/></svg>Nombre de cada invitado</li>
+        <li><svg><use href="#estrella"/></svg>Cuenta regresiva</li>
+        <li><svg><use href="#estrella"/></svg>Ubicación con Google Maps</li>
+        <li><svg><use href="#estrella"/></svg>Confirmación de asistencia</li>
+        <li><svg><use href="#estrella"/></svg>Mesa de regalos</li>
+        <li><svg><use href="#estrella"/></svg>Programa del evento</li>
+        <li><svg><use href="#estrella"/></svg>Música opcional</li>
+      </ul>
+      <p class="eventos aparece">Bodas · XV años · Baby showers · Bautizos · Cumpleaños</p>
+    </section>
+
+    <section class="seccion cierre">
+      <svg class="luna chica aparece"><use href="#luna"/></svg>
+      <h2 class="aparece">¿Celebras algo pronto?</h2>
+      <p class="aparece">Cuéntame de tu evento y te mando tu cotización sin compromiso.</p>
+      <a class="btn oro grande js-whats aparece" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+        Cotizar por WhatsApp
+      </a>
+      <div class="redes" id="redes"></div>
+    </section>
+  </main>
+
+  <footer class="pie"><span class="firma">Lunaria</span> Invitaciones digitales</footer>
+
+  <script src="datos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
