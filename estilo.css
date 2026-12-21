@@ -19,19 +19,10 @@ a { color: inherit; }
 
 /* Cielo con estrellas */
 .cielo {
-  position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    radial-gradient(1.2px 1.2px at 12% 18%, #fff8 50%, transparent 51%),
-    radial-gradient(1px 1px at 78% 9%, #fff9 50%, transparent 51%),
-    radial-gradient(1.4px 1.4px at 64% 32%, #fff6 50%, transparent 51%),
-    radial-gradient(1px 1px at 30% 58%, #fff7 50%, transparent 51%),
-    radial-gradient(1.3px 1.3px at 88% 66%, #fff6 50%, transparent 51%),
-    radial-gradient(1px 1px at 8% 84%, #fff8 50%, transparent 51%),
-    radial-gradient(1px 1px at 46% 90%, #fff5 50%, transparent 51%),
-    radial-gradient(1.2px 1.2px at 52% 12%, #fff5 50%, transparent 51%),
-    radial-gradient(80% 50% at 50% 0%, #22366a 0%, transparent 70%),
-    linear-gradient(var(--noche), #0b1328);
+  position: fixed; inset: 0; z-index: -2; pointer-events: none;
+  background: radial-gradient(80% 50% at 50% 0%, #22366a 0%, transparent 70%), linear-gradient(var(--noche), #0b1328);
 }
+.lluvia { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 
 /* Portada */
 .portada {
@@ -47,11 +38,9 @@ a { color: inherit; }
 @keyframes titila { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
 
 h1 { margin: 0; font-weight: 400; }
-.nombre {
-  display: block; font-family: "Great Vibes", cursive; font-size: clamp(4.2rem, 19vw, 7rem); line-height: 1.05;
-  background: linear-gradient(170deg, var(--oro-claro), var(--oro) 50%, #a87d3c);
-  -webkit-background-clip: text; background-clip: text; color: transparent; padding: 0 .15em;
-}
+.nombre { display: block; width: min(78vw, 400px); height: auto; margin: 0 auto; overflow: visible; }
+.nombre text { font-family: "Great Vibes", cursive; font-size: 112px; fill: url(#oroTexto); stroke: url(#oroTexto); stroke-width: .9; paint-order: stroke; }
+.anim h1.aparece { transform: none; }
 .sub { display: block; margin-top: .3rem; font-size: .78rem; letter-spacing: .42em; text-transform: uppercase; color: var(--suave); }
 .lema { max-width: 30rem; margin: 1.8rem auto 2.2rem; font-family: "Cormorant Garamond", serif; font-size: 1.32rem; line-height: 1.5; color: #e3e6ef; }
 .acciones { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; }
